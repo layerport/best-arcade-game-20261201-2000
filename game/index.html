@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBER MOTH — a lantern-moth arcade game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0716; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<noscript><p style="color:#ffe9a8;font-family:sans-serif;text-align:center;margin-top:40vh">Ember Moth needs JavaScript to play.</p></noscript>
+<canvas id="game" aria-label="Ember Moth: steer a lantern-moth, gather ember orbs, dash through ember rings, dodge the ash-wasps"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
